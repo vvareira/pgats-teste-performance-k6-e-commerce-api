@@ -11,9 +11,9 @@ Teste com carga mínima executado em um curto período de tempo antes dos testes
 
 ### `listar-produtos-test.js`
 **Conceitos aplicados:**
-* Aplicação de carga com **modelo fechado** (carga baseada na quantidade de usuários virtuais)
-* *Think Time* (`sleep`)
-* *Checks*
+* Linhas 4 a 7: Aplicação de carga com **modelo fechado** (carga baseada na quantidade de usuários virtuais)
+* Linha 15: *Think Time* (`sleep`)
+* Linhas 11 a 14: *Checks*
 * Modularização de testes
 * Variáveis de ambiente
 
@@ -24,15 +24,15 @@ Teste com carga média e período de aceleração mais longo, com o objetivo de 
 
 ### `cadastrar-produtos-test.js`
 **Conceitos aplicados:**
-* Aplicação de carga com **modelo aberto** (carga baseada em *throughput*)
-* *Ramp-up* e *Ramp-down* (`stages`)
-* *Think Time* (`sleep`)
-* *Checks*
-* *Thresholds*
-* Geração dinâmica de dados para cadastros com informações únicas
-* Reaproveitamento de dados de outra requisição
+* Linhas 17 a 23: Aplicação de carga com **modelo aberto** (carga baseada em *throughput*)
+* Linhas 25 a 30: *Ramp-up* e *Ramp-down* (`stages`)
+* Linha 60: *Think Time* (`sleep`)
+* Linhas 55 a 58: *Checks*
+* Linhas 33 a 36: *Thresholds*
+* Linha 5 e 50: Geração dinâmica de dados para cadastros com informações únicas
+* Linhas 41 e 42: Reaproveitamento de dados de outra requisição
 * Variáveis de ambiente
-* Leitura e utilização de massa de dados externa com `SharedArray` (*Data-Driven Testing*)
-* Uso da função `setup`
-* Criação de métricas customizadas
+* Linha 4: Leitura e utilização de massa de dados externa com `SharedArray` (*Data-Driven Testing*)
+* Linhas 55 a 58: Linhas 40 a 43: Uso da função `setup`
+* Linhas 6 e de 9 a 12: Criação de métricas customizadas
 * Modularização de testes
