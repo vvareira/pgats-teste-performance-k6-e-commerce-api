@@ -1,0 +1,1752 @@
+[
+  {
+    "name": "Mouse Pro X1 #001",
+    "description": "Mouse ergonômico de alta precisão - Modelo X1",
+    "categoryId": 1,
+    "price": 193.16,
+    "stock": 76
+  },
+  {
+    "name": "Mouse Advanced 1000 #002",
+    "description": "Mouse ergonômico de alta precisão - Modelo 1000",
+    "categoryId": 1,
+    "price": 97.6,
+    "stock": 221
+  },
+  {
+    "name": "Monitor Pro 15 #003",
+    "description": "Monitor de alta definição para produtividade e jogos - Modelo 15",
+    "categoryId": 1,
+    "price": 1504.3,
+    "stock": 263
+  },
+  {
+    "name": "Nobreak Pro 1000 #004",
+    "description": "Nobreak para proteção contra quedas de energia - Modelo 1000",
+    "categoryId": 1,
+    "price": 793.81,
+    "stock": 337
+  },
+  {
+    "name": "Smartphone Ergonomic 32 #005",
+    "description": "Smartphone com câmera avançada e bateria duradoura - Modelo 32",
+    "categoryId": 1,
+    "price": 4109.7,
+    "stock": 147
+  },
+  {
+    "name": "Notebook Mini 24 #006",
+    "description": "Notebook para uso profissional e diário - Modelo 24",
+    "categoryId": 1,
+    "price": 7477.53,
+    "stock": 179
+  },
+  {
+    "name": "Microfone Lite 27 #007",
+    "description": "Microfone condensador para gravações e reuniões - Modelo 27",
+    "categoryId": 1,
+    "price": 1252.08,
+    "stock": 177
+  },
+  {
+    "name": "Mouse Max M3 #008",
+    "description": "Mouse ergonômico de alta precisão - Modelo M3",
+    "categoryId": 1,
+    "price": 103.51,
+    "stock": 438
+  },
+  {
+    "name": "Roteador Eco X1 #009",
+    "description": "Roteador de alta velocidade com ampla cobertura - Modelo X1",
+    "categoryId": 1,
+    "price": 1241.55,
+    "stock": 378
+  },
+  {
+    "name": "Suporte 8K 16 #010",
+    "description": "Suporte articulado para melhor ergonomia na mesa - Modelo 16",
+    "categoryId": 1,
+    "price": 478.84,
+    "stock": 198
+  },
+  {
+    "name": "Teclado 8K S2 #011",
+    "description": "Teclado confortável com resposta tátil precisa - Modelo S2",
+    "categoryId": 1,
+    "price": 752.67,
+    "stock": 321
+  },
+  {
+    "name": "Roteador Turbo 27 #012",
+    "description": "Roteador de alta velocidade com ampla cobertura - Modelo 27",
+    "categoryId": 1,
+    "price": 1104.13,
+    "stock": 28
+  },
+  {
+    "name": "Webcam Mini S2 #013",
+    "description": "Webcam com imagem nítida para videochamadas - Modelo S2",
+    "categoryId": 1,
+    "price": 937.88,
+    "stock": 442
+  },
+  {
+    "name": "Webcam NextGen 16 #014",
+    "description": "Webcam com imagem nítida para videochamadas - Modelo 16",
+    "categoryId": 1,
+    "price": 441.7,
+    "stock": 237
+  },
+  {
+    "name": "Roteador Air V2 #015",
+    "description": "Roteador de alta velocidade com ampla cobertura - Modelo V2",
+    "categoryId": 1,
+    "price": 636.06,
+    "stock": 348
+  },
+  {
+    "name": "Microfone Prime 15 #016",
+    "description": "Microfone condensador para gravações e reuniões - Modelo 15",
+    "categoryId": 1,
+    "price": 862.23,
+    "stock": 92
+  },
+  {
+    "name": "Smartphone Elite 32 #017",
+    "description": "Smartphone com câmera avançada e bateria duradoura - Modelo 32",
+    "categoryId": 1,
+    "price": 2194.8,
+    "stock": 199
+  },
+  {
+    "name": "Microfone Modern 1000 #018",
+    "description": "Microfone condensador para gravações e reuniões - Modelo 1000",
+    "categoryId": 1,
+    "price": 425.97,
+    "stock": 171
+  },
+  {
+    "name": "Monitor Gaming 14 #019",
+    "description": "Monitor de alta definição para produtividade e jogos - Modelo 14",
+    "categoryId": 1,
+    "price": 3527.41,
+    "stock": 210
+  },
+  {
+    "name": "Microfone Max 27 #020",
+    "description": "Microfone condensador para gravações e reuniões - Modelo 27",
+    "categoryId": 1,
+    "price": 1202.71,
+    "stock": 295
+  },
+  {
+    "name": "HD Externo Slim 200 #021",
+    "description": "Armazenamento portátil de alta capacidade - Modelo 200",
+    "categoryId": 1,
+    "price": 604.42,
+    "stock": 473
+  },
+  {
+    "name": "Suporte Lite X1 #022",
+    "description": "Suporte articulado para melhor ergonomia na mesa - Modelo X1",
+    "categoryId": 1,
+    "price": 132.95,
+    "stock": 386
+  },
+  {
+    "name": "Smartphone 8K X1 #023",
+    "description": "Smartphone com câmera avançada e bateria duradoura - Modelo X1",
+    "categoryId": 1,
+    "price": 6104.99,
+    "stock": 224
+  },
+  {
+    "name": "Impressora Wireless V2 #024",
+    "description": "Impressora multifuncional econômica e rápida - Modelo V2",
+    "categoryId": 1,
+    "price": 1023.03,
+    "stock": 75
+  },
+  {
+    "name": "Tablet HD 15 #025",
+    "description": "Tablet versátil para leitura, estudos e trabalho - Modelo 15",
+    "categoryId": 1,
+    "price": 4313.23,
+    "stock": 445
+  },
+  {
+    "name": "Mouse Lite 24 #026",
+    "description": "Mouse ergonômico de alta precisão - Modelo 24",
+    "categoryId": 1,
+    "price": 524.21,
+    "stock": 221
+  },
+  {
+    "name": "Nobreak Max M3 #027",
+    "description": "Nobreak para proteção contra quedas de energia - Modelo M3",
+    "categoryId": 1,
+    "price": 1137.44,
+    "stock": 244
+  },
+  {
+    "name": "Tablet Office 1000 #028",
+    "description": "Tablet versátil para leitura, estudos e trabalho - Modelo 1000",
+    "categoryId": 1,
+    "price": 4780.47,
+    "stock": 10
+  },
+  {
+    "name": "Mouse Advanced 1000 #029",
+    "description": "Mouse ergonômico de alta precisão - Modelo 1000",
+    "categoryId": 1,
+    "price": 499.28,
+    "stock": 398
+  },
+  {
+    "name": "HD Externo Plus S2 #030",
+    "description": "Armazenamento portátil de alta capacidade - Modelo S2",
+    "categoryId": 1,
+    "price": 636.51,
+    "stock": 237
+  },
+  {
+    "name": "Notebook Elite X1 #031",
+    "description": "Notebook para uso profissional e diário - Modelo X1",
+    "categoryId": 1,
+    "price": 9311.65,
+    "stock": 395
+  },
+  {
+    "name": "Cadeira 4K 16 #032",
+    "description": "Cadeira ergonômica com ajuste de altura e lombar - Modelo 16",
+    "categoryId": 1,
+    "price": 2869.82,
+    "stock": 157
+  },
+  {
+    "name": "Tablet Eco 27 #033",
+    "description": "Tablet versátil para leitura, estudos e trabalho - Modelo 27",
+    "categoryId": 1,
+    "price": 1630.13,
+    "stock": 395
+  },
+  {
+    "name": "Cadeira 8K 500 #034",
+    "description": "Cadeira ergonômica com ajuste de altura e lombar - Modelo 500",
+    "categoryId": 1,
+    "price": 2992.16,
+    "stock": 311
+  },
+  {
+    "name": "HD Externo HD 13 #035",
+    "description": "Armazenamento portátil de alta capacidade - Modelo 13",
+    "categoryId": 1,
+    "price": 371.73,
+    "stock": 190
+  },
+  {
+    "name": "SSD Gaming 14 #036",
+    "description": "Unidade de armazenamento rápido de estado sólido - Modelo 14",
+    "categoryId": 1,
+    "price": 577.8,
+    "stock": 295
+  },
+  {
+    "name": "Teclado Max 200 #037",
+    "description": "Teclado confortável com resposta tátil precisa - Modelo 200",
+    "categoryId": 1,
+    "price": 741.9,
+    "stock": 394
+  },
+  {
+    "name": "Smartphone Mini 17 #038",
+    "description": "Smartphone com câmera avançada e bateria duradoura - Modelo 17",
+    "categoryId": 1,
+    "price": 1960.22,
+    "stock": 248
+  },
+  {
+    "name": "Smartphone Air X1 #039",
+    "description": "Smartphone com câmera avançada e bateria duradoura - Modelo X1",
+    "categoryId": 1,
+    "price": 4635.41,
+    "stock": 315
+  },
+  {
+    "name": "Carregador Slim 1000 #040",
+    "description": "Carregador rápido compatível com múltiplos dispositivos - Modelo 1000",
+    "categoryId": 1,
+    "price": 300.46,
+    "stock": 358
+  },
+  {
+    "name": "Mesa Prime S2 #041",
+    "description": "Mesa espaçosa com acabamento resistente - Modelo S2",
+    "categoryId": 1,
+    "price": 1108.34,
+    "stock": 348
+  },
+  {
+    "name": "Roteador Mechanical 500 #042",
+    "description": "Roteador de alta velocidade com ampla cobertura - Modelo 500",
+    "categoryId": 1,
+    "price": 764.99,
+    "stock": 131
+  },
+  {
+    "name": "Webcam Max G5 #043",
+    "description": "Webcam com imagem nítida para videochamadas - Modelo G5",
+    "categoryId": 1,
+    "price": 147.25,
+    "stock": 288
+  },
+  {
+    "name": "Webcam Turbo 32 #044",
+    "description": "Webcam com imagem nítida para videochamadas - Modelo 32",
+    "categoryId": 1,
+    "price": 135.9,
+    "stock": 367
+  },
+  {
+    "name": "Monitor Gaming 15 #045",
+    "description": "Monitor de alta definição para produtividade e jogos - Modelo 15",
+    "categoryId": 1,
+    "price": 3873.7,
+    "stock": 445
+  },
+  {
+    "name": "HD Externo Max 500 #046",
+    "description": "Armazenamento portátil de alta capacidade - Modelo 500",
+    "categoryId": 1,
+    "price": 475.16,
+    "stock": 347
+  },
+  {
+    "name": "Caixa de Som Slim 1000 #047",
+    "description": "Caixa de som estéreo com graves reforçados - Modelo 1000",
+    "categoryId": 1,
+    "price": 307.14,
+    "stock": 483
+  },
+  {
+    "name": "Impressora Turbo 200 #048",
+    "description": "Impressora multifuncional econômica e rápida - Modelo 200",
+    "categoryId": 1,
+    "price": 1070.85,
+    "stock": 247
+  },
+  {
+    "name": "Carregador Slim 16 #049",
+    "description": "Carregador rápido compatível com múltiplos dispositivos - Modelo 16",
+    "categoryId": 1,
+    "price": 86.5,
+    "stock": 225
+  },
+  {
+    "name": "Roteador Ergonomic Z9 #050",
+    "description": "Roteador de alta velocidade com ampla cobertura - Modelo Z9",
+    "categoryId": 1,
+    "price": 785.81,
+    "stock": 378
+  },
+  {
+    "name": "Monitor Advanced 16 #051",
+    "description": "Monitor de alta definição para produtividade e jogos - Modelo 16",
+    "categoryId": 1,
+    "price": 959.11,
+    "stock": 377
+  },
+  {
+    "name": "HD Externo Mega 16 #052",
+    "description": "Armazenamento portátil de alta capacidade - Modelo 16",
+    "categoryId": 1,
+    "price": 483.9,
+    "stock": 102
+  },
+  {
+    "name": "Smartphone Mechanical 17 #053",
+    "description": "Smartphone com câmera avançada e bateria duradoura - Modelo 17",
+    "categoryId": 1,
+    "price": 3926.61,
+    "stock": 147
+  },
+  {
+    "name": "Suporte Gaming 15 #054",
+    "description": "Suporte articulado para melhor ergonomia na mesa - Modelo 15",
+    "categoryId": 1,
+    "price": 258.9,
+    "stock": 446
+  },
+  {
+    "name": "Smartphone Plus 14 #055",
+    "description": "Smartphone com câmera avançada e bateria duradoura - Modelo 14",
+    "categoryId": 1,
+    "price": 5469.37,
+    "stock": 281
+  },
+  {
+    "name": "Notebook Max 32 #056",
+    "description": "Notebook para uso profissional e diário - Modelo 32",
+    "categoryId": 1,
+    "price": 3914.28,
+    "stock": 253
+  },
+  {
+    "name": "Caixa de Som Slim M3 #057",
+    "description": "Caixa de som estéreo com graves reforçados - Modelo M3",
+    "categoryId": 1,
+    "price": 1454.64,
+    "stock": 89
+  },
+  {
+    "name": "Hub USB Pro M3 #058",
+    "description": "Adaptador multiportas para expansão de conectividade - Modelo M3",
+    "categoryId": 1,
+    "price": 155.47,
+    "stock": 406
+  },
+  {
+    "name": "Suporte Studio Z9 #059",
+    "description": "Suporte articulado para melhor ergonomia na mesa - Modelo Z9",
+    "categoryId": 1,
+    "price": 364.09,
+    "stock": 379
+  },
+  {
+    "name": "Smartphone Advanced 200 #060",
+    "description": "Smartphone com câmera avançada e bateria duradoura - Modelo 200",
+    "categoryId": 1,
+    "price": 2137.14,
+    "stock": 156
+  },
+  {
+    "name": "Mesa Ultra 1000 #061",
+    "description": "Mesa espaçosa com acabamento resistente - Modelo 1000",
+    "categoryId": 1,
+    "price": 550.58,
+    "stock": 165
+  },
+  {
+    "name": "Monitor Ultra 200 #062",
+    "description": "Monitor de alta definição para produtividade e jogos - Modelo 200",
+    "categoryId": 1,
+    "price": 2484.83,
+    "stock": 441
+  },
+  {
+    "name": "Tablet Air 14 #063",
+    "description": "Tablet versátil para leitura, estudos e trabalho - Modelo 14",
+    "categoryId": 1,
+    "price": 5225.47,
+    "stock": 46
+  },
+  {
+    "name": "Cadeira Max 15 #064",
+    "description": "Cadeira ergonômica com ajuste de altura e lombar - Modelo 15",
+    "categoryId": 1,
+    "price": 2371.79,
+    "stock": 125
+  },
+  {
+    "name": "Hub USB Plus 32 #065",
+    "description": "Adaptador multiportas para expansão de conectividade - Modelo 32",
+    "categoryId": 1,
+    "price": 268.41,
+    "stock": 25
+  },
+  {
+    "name": "Nobreak Max Z9 #066",
+    "description": "Nobreak para proteção contra quedas de energia - Modelo Z9",
+    "categoryId": 1,
+    "price": 1655.86,
+    "stock": 294
+  },
+  {
+    "name": "Tablet Compact X1 #067",
+    "description": "Tablet versátil para leitura, estudos e trabalho - Modelo X1",
+    "categoryId": 1,
+    "price": 1858.95,
+    "stock": 371
+  },
+  {
+    "name": "HD Externo Gaming X1 #068",
+    "description": "Armazenamento portátil de alta capacidade - Modelo X1",
+    "categoryId": 1,
+    "price": 604.54,
+    "stock": 348
+  },
+  {
+    "name": "SSD Mechanical G5 #069",
+    "description": "Unidade de armazenamento rápido de estado sólido - Modelo G5",
+    "categoryId": 1,
+    "price": 1685.72,
+    "stock": 484
+  },
+  {
+    "name": "Teclado Pro 100 #070",
+    "description": "Teclado confortável com resposta tátil precisa - Modelo 100",
+    "categoryId": 1,
+    "price": 585.03,
+    "stock": 293
+  },
+  {
+    "name": "Mouse Max 1000 #071",
+    "description": "Mouse ergonômico de alta precisão - Modelo 1000",
+    "categoryId": 1,
+    "price": 173.96,
+    "stock": 140
+  },
+  {
+    "name": "Headset Modern V2 #072",
+    "description": "Headset com áudio imersivo e microfone integrado - Modelo V2",
+    "categoryId": 1,
+    "price": 1247.51,
+    "stock": 455
+  },
+  {
+    "name": "Webcam Smart S2 #073",
+    "description": "Webcam com imagem nítida para videochamadas - Modelo S2",
+    "categoryId": 1,
+    "price": 259.35,
+    "stock": 431
+  },
+  {
+    "name": "Smartphone Prime S2 #074",
+    "description": "Smartphone com câmera avançada e bateria duradoura - Modelo S2",
+    "categoryId": 1,
+    "price": 5198.24,
+    "stock": 418
+  },
+  {
+    "name": "Tablet Pro 1000 #075",
+    "description": "Tablet versátil para leitura, estudos e trabalho - Modelo 1000",
+    "categoryId": 1,
+    "price": 2282.24,
+    "stock": 344
+  },
+  {
+    "name": "Mouse Classic 17 #076",
+    "description": "Mouse ergonômico de alta precisão - Modelo 17",
+    "categoryId": 1,
+    "price": 205.0,
+    "stock": 460
+  },
+  {
+    "name": "Mouse Elite 1000 #077",
+    "description": "Mouse ergonômico de alta precisão - Modelo 1000",
+    "categoryId": 1,
+    "price": 139.05,
+    "stock": 149
+  },
+  {
+    "name": "Nobreak Slim G5 #078",
+    "description": "Nobreak para proteção contra quedas de energia - Modelo G5",
+    "categoryId": 1,
+    "price": 802.76,
+    "stock": 329
+  },
+  {
+    "name": "Microfone 4K 200 #079",
+    "description": "Microfone condensador para gravações e reuniões - Modelo 200",
+    "categoryId": 1,
+    "price": 461.26,
+    "stock": 469
+  },
+  {
+    "name": "Monitor Max Z9 #080",
+    "description": "Monitor de alta definição para produtividade e jogos - Modelo Z9",
+    "categoryId": 1,
+    "price": 3611.25,
+    "stock": 27
+  },
+  {
+    "name": "Notebook Compact 17 #081",
+    "description": "Notebook para uso profissional e diário - Modelo 17",
+    "categoryId": 1,
+    "price": 7068.66,
+    "stock": 139
+  },
+  {
+    "name": "Cadeira Elite 100 #082",
+    "description": "Cadeira ergonômica com ajuste de altura e lombar - Modelo 100",
+    "categoryId": 1,
+    "price": 2056.79,
+    "stock": 223
+  },
+  {
+    "name": "Smartphone Pro 16 #083",
+    "description": "Smartphone com câmera avançada e bateria duradoura - Modelo 16",
+    "categoryId": 1,
+    "price": 1604.13,
+    "stock": 457
+  },
+  {
+    "name": "Headset 8K 14 #084",
+    "description": "Headset com áudio imersivo e microfone integrado - Modelo 14",
+    "categoryId": 1,
+    "price": 1188.28,
+    "stock": 303
+  },
+  {
+    "name": "Smartphone Lite Z9 #085",
+    "description": "Smartphone com câmera avançada e bateria duradoura - Modelo Z9",
+    "categoryId": 1,
+    "price": 1953.88,
+    "stock": 162
+  },
+  {
+    "name": "Roteador Classic 14 #086",
+    "description": "Roteador de alta velocidade com ampla cobertura - Modelo 14",
+    "categoryId": 1,
+    "price": 1364.56,
+    "stock": 112
+  },
+  {
+    "name": "Webcam Advanced 16 #087",
+    "description": "Webcam com imagem nítida para videochamadas - Modelo 16",
+    "categoryId": 1,
+    "price": 420.02,
+    "stock": 291
+  },
+  {
+    "name": "Carregador Eco 17 #088",
+    "description": "Carregador rápido compatível com múltiplos dispositivos - Modelo 17",
+    "categoryId": 1,
+    "price": 355.87,
+    "stock": 126
+  },
+  {
+    "name": "Cadeira Mega 24 #089",
+    "description": "Cadeira ergonômica com ajuste de altura e lombar - Modelo 24",
+    "categoryId": 1,
+    "price": 2897.61,
+    "stock": 17
+  },
+  {
+    "name": "Cadeira Elite G5 #090",
+    "description": "Cadeira ergonômica com ajuste de altura e lombar - Modelo G5",
+    "categoryId": 1,
+    "price": 2645.09,
+    "stock": 215
+  },
+  {
+    "name": "Webcam Office 24 #091",
+    "description": "Webcam com imagem nítida para videochamadas - Modelo 24",
+    "categoryId": 1,
+    "price": 775.65,
+    "stock": 60
+  },
+  {
+    "name": "Hub USB NextGen 14 #092",
+    "description": "Adaptador multiportas para expansão de conectividade - Modelo 14",
+    "categoryId": 1,
+    "price": 369.09,
+    "stock": 118
+  },
+  {
+    "name": "Mesa Super 100 #093",
+    "description": "Mesa espaçosa com acabamento resistente - Modelo 100",
+    "categoryId": 1,
+    "price": 1026.94,
+    "stock": 425
+  },
+  {
+    "name": "Webcam Gaming 13 #094",
+    "description": "Webcam com imagem nítida para videochamadas - Modelo 13",
+    "categoryId": 1,
+    "price": 671.23,
+    "stock": 209
+  },
+  {
+    "name": "HD Externo Office 15 #095",
+    "description": "Armazenamento portátil de alta capacidade - Modelo 15",
+    "categoryId": 1,
+    "price": 1072.85,
+    "stock": 147
+  },
+  {
+    "name": "Roteador Essential 500 #096",
+    "description": "Roteador de alta velocidade com ampla cobertura - Modelo 500",
+    "categoryId": 1,
+    "price": 695.57,
+    "stock": 436
+  },
+  {
+    "name": "Smartphone Compact 13 #097",
+    "description": "Smartphone com câmera avançada e bateria duradoura - Modelo 13",
+    "categoryId": 1,
+    "price": 1872.79,
+    "stock": 138
+  },
+  {
+    "name": "Cadeira Turbo X1 #098",
+    "description": "Cadeira ergonômica com ajuste de altura e lombar - Modelo X1",
+    "categoryId": 1,
+    "price": 747.56,
+    "stock": 310
+  },
+  {
+    "name": "Carregador Smart G5 #099",
+    "description": "Carregador rápido compatível com múltiplos dispositivos - Modelo G5",
+    "categoryId": 1,
+    "price": 196.83,
+    "stock": 266
+  },
+  {
+    "name": "Mouse Wireless 27 #100",
+    "description": "Mouse ergonômico de alta precisão - Modelo 27",
+    "categoryId": 1,
+    "price": 199.11,
+    "stock": 367
+  },
+  {
+    "name": "Carregador Pro 500 #101",
+    "description": "Carregador rápido compatível com múltiplos dispositivos - Modelo 500",
+    "categoryId": 1,
+    "price": 355.81,
+    "stock": 280
+  },
+  {
+    "name": "Mesa Smart Z9 #102",
+    "description": "Mesa espaçosa com acabamento resistente - Modelo Z9",
+    "categoryId": 1,
+    "price": 565.46,
+    "stock": 345
+  },
+  {
+    "name": "HD Externo Eco G5 #103",
+    "description": "Armazenamento portátil de alta capacidade - Modelo G5",
+    "categoryId": 1,
+    "price": 823.98,
+    "stock": 68
+  },
+  {
+    "name": "SSD 4K S2 #104",
+    "description": "Unidade de armazenamento rápido de estado sólido - Modelo S2",
+    "categoryId": 1,
+    "price": 1263.7,
+    "stock": 172
+  },
+  {
+    "name": "Hub USB Prime S2 #105",
+    "description": "Adaptador multiportas para expansão de conectividade - Modelo S2",
+    "categoryId": 1,
+    "price": 259.59,
+    "stock": 103
+  },
+  {
+    "name": "Carregador Advanced M3 #106",
+    "description": "Carregador rápido compatível com múltiplos dispositivos - Modelo M3",
+    "categoryId": 1,
+    "price": 275.13,
+    "stock": 467
+  },
+  {
+    "name": "Cadeira Eco S2 #107",
+    "description": "Cadeira ergonômica com ajuste de altura e lombar - Modelo S2",
+    "categoryId": 1,
+    "price": 1685.49,
+    "stock": 431
+  },
+  {
+    "name": "Notebook Studio S2 #108",
+    "description": "Notebook para uso profissional e diário - Modelo S2",
+    "categoryId": 1,
+    "price": 4208.22,
+    "stock": 407
+  },
+  {
+    "name": "Impressora Eco G5 #109",
+    "description": "Impressora multifuncional econômica e rápida - Modelo G5",
+    "categoryId": 1,
+    "price": 1519.28,
+    "stock": 231
+  },
+  {
+    "name": "Mesa 4K 200 #110",
+    "description": "Mesa espaçosa com acabamento resistente - Modelo 200",
+    "categoryId": 1,
+    "price": 1759.66,
+    "stock": 496
+  },
+  {
+    "name": "Cadeira Advanced 15 #111",
+    "description": "Cadeira ergonômica com ajuste de altura e lombar - Modelo 15",
+    "categoryId": 1,
+    "price": 1373.66,
+    "stock": 344
+  },
+  {
+    "name": "Nobreak Compact 15 #112",
+    "description": "Nobreak para proteção contra quedas de energia - Modelo 15",
+    "categoryId": 1,
+    "price": 1958.64,
+    "stock": 389
+  },
+  {
+    "name": "Webcam Advanced S2 #113",
+    "description": "Webcam com imagem nítida para videochamadas - Modelo S2",
+    "categoryId": 1,
+    "price": 314.21,
+    "stock": 106
+  },
+  {
+    "name": "Headset Pro 14 #114",
+    "description": "Headset com áudio imersivo e microfone integrado - Modelo 14",
+    "categoryId": 1,
+    "price": 433.4,
+    "stock": 248
+  },
+  {
+    "name": "Nobreak NextGen 15 #115",
+    "description": "Nobreak para proteção contra quedas de energia - Modelo 15",
+    "categoryId": 1,
+    "price": 1276.18,
+    "stock": 458
+  },
+  {
+    "name": "Impressora Slim M3 #116",
+    "description": "Impressora multifuncional econômica e rápida - Modelo M3",
+    "categoryId": 1,
+    "price": 1578.64,
+    "stock": 129
+  },
+  {
+    "name": "Headset Essential 13 #117",
+    "description": "Headset com áudio imersivo e microfone integrado - Modelo 13",
+    "categoryId": 1,
+    "price": 1262.6,
+    "stock": 445
+  },
+  {
+    "name": "Mouse Mini Z9 #118",
+    "description": "Mouse ergonômico de alta precisão - Modelo Z9",
+    "categoryId": 1,
+    "price": 177.4,
+    "stock": 416
+  },
+  {
+    "name": "Tablet Mechanical 14 #119",
+    "description": "Tablet versátil para leitura, estudos e trabalho - Modelo 14",
+    "categoryId": 1,
+    "price": 3430.46,
+    "stock": 474
+  },
+  {
+    "name": "Mouse Mechanical 17 #120",
+    "description": "Mouse ergonômico de alta precisão - Modelo 17",
+    "categoryId": 1,
+    "price": 529.86,
+    "stock": 346
+  },
+  {
+    "name": "Tablet 8K G5 #121",
+    "description": "Tablet versátil para leitura, estudos e trabalho - Modelo G5",
+    "categoryId": 1,
+    "price": 5177.68,
+    "stock": 461
+  },
+  {
+    "name": "Suporte Eco 500 #122",
+    "description": "Suporte articulado para melhor ergonomia na mesa - Modelo 500",
+    "categoryId": 1,
+    "price": 252.1,
+    "stock": 469
+  },
+  {
+    "name": "Smartphone Mechanical 24 #123",
+    "description": "Smartphone com câmera avançada e bateria duradoura - Modelo 24",
+    "categoryId": 1,
+    "price": 6082.49,
+    "stock": 248
+  },
+  {
+    "name": "Suporte Office 32 #124",
+    "description": "Suporte articulado para melhor ergonomia na mesa - Modelo 32",
+    "categoryId": 1,
+    "price": 423.54,
+    "stock": 146
+  },
+  {
+    "name": "Tablet HD 32 #125",
+    "description": "Tablet versátil para leitura, estudos e trabalho - Modelo 32",
+    "categoryId": 1,
+    "price": 2171.96,
+    "stock": 44
+  },
+  {
+    "name": "SSD Gaming X1 #126",
+    "description": "Unidade de armazenamento rápido de estado sólido - Modelo X1",
+    "categoryId": 1,
+    "price": 730.71,
+    "stock": 462
+  },
+  {
+    "name": "Smartphone Max 17 #127",
+    "description": "Smartphone com câmera avançada e bateria duradoura - Modelo 17",
+    "categoryId": 1,
+    "price": 2110.57,
+    "stock": 201
+  },
+  {
+    "name": "Headset Prime 27 #128",
+    "description": "Headset com áudio imersivo e microfone integrado - Modelo 27",
+    "categoryId": 1,
+    "price": 202.21,
+    "stock": 213
+  },
+  {
+    "name": "HD Externo 8K 100 #129",
+    "description": "Armazenamento portátil de alta capacidade - Modelo 100",
+    "categoryId": 1,
+    "price": 620.93,
+    "stock": 110
+  },
+  {
+    "name": "Carregador Wireless 13 #130",
+    "description": "Carregador rápido compatível com múltiplos dispositivos - Modelo 13",
+    "categoryId": 1,
+    "price": 333.44,
+    "stock": 396
+  },
+  {
+    "name": "Impressora Wireless 200 #131",
+    "description": "Impressora multifuncional econômica e rápida - Modelo 200",
+    "categoryId": 1,
+    "price": 591.91,
+    "stock": 185
+  },
+  {
+    "name": "SSD Mini M3 #132",
+    "description": "Unidade de armazenamento rápido de estado sólido - Modelo M3",
+    "categoryId": 1,
+    "price": 1564.05,
+    "stock": 493
+  },
+  {
+    "name": "Carregador 8K 1000 #133",
+    "description": "Carregador rápido compatível com múltiplos dispositivos - Modelo 1000",
+    "categoryId": 1,
+    "price": 314.96,
+    "stock": 464
+  },
+  {
+    "name": "Webcam HD 32 #134",
+    "description": "Webcam com imagem nítida para videochamadas - Modelo 32",
+    "categoryId": 1,
+    "price": 353.81,
+    "stock": 253
+  },
+  {
+    "name": "Notebook Wireless G5 #135",
+    "description": "Notebook para uso profissional e diário - Modelo G5",
+    "categoryId": 1,
+    "price": 7281.45,
+    "stock": 413
+  },
+  {
+    "name": "Hub USB Elite 24 #136",
+    "description": "Adaptador multiportas para expansão de conectividade - Modelo 24",
+    "categoryId": 1,
+    "price": 362.58,
+    "stock": 475
+  },
+  {
+    "name": "Headset Eco 1000 #137",
+    "description": "Headset com áudio imersivo e microfone integrado - Modelo 1000",
+    "categoryId": 1,
+    "price": 154.52,
+    "stock": 206
+  },
+  {
+    "name": "Impressora Turbo 13 #138",
+    "description": "Impressora multifuncional econômica e rápida - Modelo 13",
+    "categoryId": 1,
+    "price": 749.57,
+    "stock": 224
+  },
+  {
+    "name": "Headset NextGen 100 #139",
+    "description": "Headset com áudio imersivo e microfone integrado - Modelo 100",
+    "categoryId": 1,
+    "price": 352.61,
+    "stock": 138
+  },
+  {
+    "name": "Hub USB Compact 27 #140",
+    "description": "Adaptador multiportas para expansão de conectividade - Modelo 27",
+    "categoryId": 1,
+    "price": 223.69,
+    "stock": 177
+  },
+  {
+    "name": "Hub USB Office Z9 #141",
+    "description": "Adaptador multiportas para expansão de conectividade - Modelo Z9",
+    "categoryId": 1,
+    "price": 150.82,
+    "stock": 46
+  },
+  {
+    "name": "Caixa de Som Pro 1000 #142",
+    "description": "Caixa de som estéreo com graves reforçados - Modelo 1000",
+    "categoryId": 1,
+    "price": 187.61,
+    "stock": 492
+  },
+  {
+    "name": "Roteador Gaming 15 #143",
+    "description": "Roteador de alta velocidade com ampla cobertura - Modelo 15",
+    "categoryId": 1,
+    "price": 1206.85,
+    "stock": 338
+  },
+  {
+    "name": "Monitor Mini 13 #144",
+    "description": "Monitor de alta definição para produtividade e jogos - Modelo 13",
+    "categoryId": 1,
+    "price": 4026.16,
+    "stock": 107
+  },
+  {
+    "name": "Notebook Eco 17 #145",
+    "description": "Notebook para uso profissional e diário - Modelo 17",
+    "categoryId": 1,
+    "price": 4398.25,
+    "stock": 247
+  },
+  {
+    "name": "Mouse Turbo 27 #146",
+    "description": "Mouse ergonômico de alta precisão - Modelo 27",
+    "categoryId": 1,
+    "price": 326.35,
+    "stock": 136
+  },
+  {
+    "name": "Roteador Air 16 #147",
+    "description": "Roteador de alta velocidade com ampla cobertura - Modelo 16",
+    "categoryId": 1,
+    "price": 1202.24,
+    "stock": 88
+  },
+  {
+    "name": "SSD Plus 13 #148",
+    "description": "Unidade de armazenamento rápido de estado sólido - Modelo 13",
+    "categoryId": 1,
+    "price": 1685.51,
+    "stock": 299
+  },
+  {
+    "name": "Hub USB Wireless 27 #149",
+    "description": "Adaptador multiportas para expansão de conectividade - Modelo 27",
+    "categoryId": 1,
+    "price": 87.36,
+    "stock": 358
+  },
+  {
+    "name": "Webcam Plus S2 #150",
+    "description": "Webcam com imagem nítida para videochamadas - Modelo S2",
+    "categoryId": 1,
+    "price": 827.24,
+    "stock": 312
+  },
+  {
+    "name": "Mouse Mega 14 #151",
+    "description": "Mouse ergonômico de alta precisão - Modelo 14",
+    "categoryId": 1,
+    "price": 255.06,
+    "stock": 224
+  },
+  {
+    "name": "Roteador Max 500 #152",
+    "description": "Roteador de alta velocidade com ampla cobertura - Modelo 500",
+    "categoryId": 1,
+    "price": 1027.71,
+    "stock": 11
+  },
+  {
+    "name": "Carregador Super 200 #153",
+    "description": "Carregador rápido compatível com múltiplos dispositivos - Modelo 200",
+    "categoryId": 1,
+    "price": 89.3,
+    "stock": 496
+  },
+  {
+    "name": "Roteador Essential 100 #154",
+    "description": "Roteador de alta velocidade com ampla cobertura - Modelo 100",
+    "categoryId": 1,
+    "price": 1107.79,
+    "stock": 227
+  },
+  {
+    "name": "Cadeira Elite 500 #155",
+    "description": "Cadeira ergonômica com ajuste de altura e lombar - Modelo 500",
+    "categoryId": 1,
+    "price": 3111.96,
+    "stock": 143
+  },
+  {
+    "name": "Nobreak Mega 1000 #156",
+    "description": "Nobreak para proteção contra quedas de energia - Modelo 1000",
+    "categoryId": 1,
+    "price": 1876.33,
+    "stock": 243
+  },
+  {
+    "name": "Carregador Super X1 #157",
+    "description": "Carregador rápido compatível com múltiplos dispositivos - Modelo X1",
+    "categoryId": 1,
+    "price": 159.75,
+    "stock": 130
+  },
+  {
+    "name": "Teclado Office 100 #158",
+    "description": "Teclado confortável com resposta tátil precisa - Modelo 100",
+    "categoryId": 1,
+    "price": 281.31,
+    "stock": 242
+  },
+  {
+    "name": "Impressora Eco M3 #159",
+    "description": "Impressora multifuncional econômica e rápida - Modelo M3",
+    "categoryId": 1,
+    "price": 1259.52,
+    "stock": 258
+  },
+  {
+    "name": "HD Externo Air 200 #160",
+    "description": "Armazenamento portátil de alta capacidade - Modelo 200",
+    "categoryId": 1,
+    "price": 453.94,
+    "stock": 413
+  },
+  {
+    "name": "Microfone Compact X1 #161",
+    "description": "Microfone condensador para gravações e reuniões - Modelo X1",
+    "categoryId": 1,
+    "price": 1165.96,
+    "stock": 364
+  },
+  {
+    "name": "Microfone 8K 13 #162",
+    "description": "Microfone condensador para gravações e reuniões - Modelo 13",
+    "categoryId": 1,
+    "price": 758.62,
+    "stock": 102
+  },
+  {
+    "name": "Teclado Gaming Z9 #163",
+    "description": "Teclado confortável com resposta tátil precisa - Modelo Z9",
+    "categoryId": 1,
+    "price": 478.31,
+    "stock": 393
+  },
+  {
+    "name": "Webcam Prime 200 #164",
+    "description": "Webcam com imagem nítida para videochamadas - Modelo 200",
+    "categoryId": 1,
+    "price": 659.64,
+    "stock": 256
+  },
+  {
+    "name": "Suporte Mega 13 #165",
+    "description": "Suporte articulado para melhor ergonomia na mesa - Modelo 13",
+    "categoryId": 1,
+    "price": 113.62,
+    "stock": 118
+  },
+  {
+    "name": "Hub USB Prime 32 #166",
+    "description": "Adaptador multiportas para expansão de conectividade - Modelo 32",
+    "categoryId": 1,
+    "price": 170.23,
+    "stock": 302
+  },
+  {
+    "name": "Roteador HD 1000 #167",
+    "description": "Roteador de alta velocidade com ampla cobertura - Modelo 1000",
+    "categoryId": 1,
+    "price": 871.44,
+    "stock": 222
+  },
+  {
+    "name": "Smartphone Compact V2 #168",
+    "description": "Smartphone com câmera avançada e bateria duradoura - Modelo V2",
+    "categoryId": 1,
+    "price": 5809.13,
+    "stock": 143
+  },
+  {
+    "name": "SSD Office 32 #169",
+    "description": "Unidade de armazenamento rápido de estado sólido - Modelo 32",
+    "categoryId": 1,
+    "price": 384.26,
+    "stock": 103
+  },
+  {
+    "name": "HD Externo Plus 1000 #170",
+    "description": "Armazenamento portátil de alta capacidade - Modelo 1000",
+    "categoryId": 1,
+    "price": 1059.72,
+    "stock": 358
+  },
+  {
+    "name": "Cadeira Slim 27 #171",
+    "description": "Cadeira ergonômica com ajuste de altura e lombar - Modelo 27",
+    "categoryId": 1,
+    "price": 2533.44,
+    "stock": 146
+  },
+  {
+    "name": "Impressora Mini 500 #172",
+    "description": "Impressora multifuncional econômica e rápida - Modelo 500",
+    "categoryId": 1,
+    "price": 1785.52,
+    "stock": 56
+  },
+  {
+    "name": "Mesa Studio 32 #173",
+    "description": "Mesa espaçosa com acabamento resistente - Modelo 32",
+    "categoryId": 1,
+    "price": 1045.45,
+    "stock": 159
+  },
+  {
+    "name": "Notebook Prime 1000 #174",
+    "description": "Notebook para uso profissional e diário - Modelo 1000",
+    "categoryId": 1,
+    "price": 3648.11,
+    "stock": 28
+  },
+  {
+    "name": "Monitor 8K S2 #175",
+    "description": "Monitor de alta definição para produtividade e jogos - Modelo S2",
+    "categoryId": 1,
+    "price": 3156.09,
+    "stock": 69
+  },
+  {
+    "name": "Caixa de Som Plus 13 #176",
+    "description": "Caixa de som estéreo com graves reforçados - Modelo 13",
+    "categoryId": 1,
+    "price": 965.36,
+    "stock": 245
+  },
+  {
+    "name": "Caixa de Som Mechanical G5 #177",
+    "description": "Caixa de som estéreo com graves reforçados - Modelo G5",
+    "categoryId": 1,
+    "price": 384.7,
+    "stock": 31
+  },
+  {
+    "name": "Microfone NextGen 200 #178",
+    "description": "Microfone condensador para gravações e reuniões - Modelo 200",
+    "categoryId": 1,
+    "price": 307.78,
+    "stock": 38
+  },
+  {
+    "name": "Hub USB HD 15 #179",
+    "description": "Adaptador multiportas para expansão de conectividade - Modelo 15",
+    "categoryId": 1,
+    "price": 267.73,
+    "stock": 356
+  },
+  {
+    "name": "Monitor Lite 17 #180",
+    "description": "Monitor de alta definição para produtividade e jogos - Modelo 17",
+    "categoryId": 1,
+    "price": 3548.44,
+    "stock": 490
+  },
+  {
+    "name": "SSD Max 32 #181",
+    "description": "Unidade de armazenamento rápido de estado sólido - Modelo 32",
+    "categoryId": 1,
+    "price": 380.71,
+    "stock": 396
+  },
+  {
+    "name": "Carregador Eco 32 #182",
+    "description": "Carregador rápido compatível com múltiplos dispositivos - Modelo 32",
+    "categoryId": 1,
+    "price": 307.1,
+    "stock": 199
+  },
+  {
+    "name": "Suporte Modern 100 #183",
+    "description": "Suporte articulado para melhor ergonomia na mesa - Modelo 100",
+    "categoryId": 1,
+    "price": 198.4,
+    "stock": 306
+  },
+  {
+    "name": "Carregador Studio 14 #184",
+    "description": "Carregador rápido compatível com múltiplos dispositivos - Modelo 14",
+    "categoryId": 1,
+    "price": 253.13,
+    "stock": 383
+  },
+  {
+    "name": "Mouse Mini 27 #185",
+    "description": "Mouse ergonômico de alta precisão - Modelo 27",
+    "categoryId": 1,
+    "price": 423.44,
+    "stock": 140
+  },
+  {
+    "name": "Teclado Air 32 #186",
+    "description": "Teclado confortável com resposta tátil precisa - Modelo 32",
+    "categoryId": 1,
+    "price": 224.92,
+    "stock": 43
+  },
+  {
+    "name": "Cadeira Pro Z9 #187",
+    "description": "Cadeira ergonômica com ajuste de altura e lombar - Modelo Z9",
+    "categoryId": 1,
+    "price": 1798.78,
+    "stock": 309
+  },
+  {
+    "name": "Caixa de Som Studio 14 #188",
+    "description": "Caixa de som estéreo com graves reforçados - Modelo 14",
+    "categoryId": 1,
+    "price": 454.9,
+    "stock": 366
+  },
+  {
+    "name": "SSD Prime 100 #189",
+    "description": "Unidade de armazenamento rápido de estado sólido - Modelo 100",
+    "categoryId": 1,
+    "price": 304.6,
+    "stock": 124
+  },
+  {
+    "name": "Microfone Mega 27 #190",
+    "description": "Microfone condensador para gravações e reuniões - Modelo 27",
+    "categoryId": 1,
+    "price": 656.16,
+    "stock": 283
+  },
+  {
+    "name": "Webcam Essential 17 #191",
+    "description": "Webcam com imagem nítida para videochamadas - Modelo 17",
+    "categoryId": 1,
+    "price": 874.9,
+    "stock": 428
+  },
+  {
+    "name": "Headset Max 14 #192",
+    "description": "Headset com áudio imersivo e microfone integrado - Modelo 14",
+    "categoryId": 1,
+    "price": 332.38,
+    "stock": 162
+  },
+  {
+    "name": "Nobreak Elite S2 #193",
+    "description": "Nobreak para proteção contra quedas de energia - Modelo S2",
+    "categoryId": 1,
+    "price": 1245.61,
+    "stock": 244
+  },
+  {
+    "name": "SSD Prime M3 #194",
+    "description": "Unidade de armazenamento rápido de estado sólido - Modelo M3",
+    "categoryId": 1,
+    "price": 1707.71,
+    "stock": 261
+  },
+  {
+    "name": "Smartphone HD 100 #195",
+    "description": "Smartphone com câmera avançada e bateria duradoura - Modelo 100",
+    "categoryId": 1,
+    "price": 1638.96,
+    "stock": 25
+  },
+  {
+    "name": "Carregador Elite G5 #196",
+    "description": "Carregador rápido compatível com múltiplos dispositivos - Modelo G5",
+    "categoryId": 1,
+    "price": 251.21,
+    "stock": 18
+  },
+  {
+    "name": "Teclado Gaming 13 #197",
+    "description": "Teclado confortável com resposta tátil precisa - Modelo 13",
+    "categoryId": 1,
+    "price": 889.66,
+    "stock": 349
+  },
+  {
+    "name": "Microfone Turbo 14 #198",
+    "description": "Microfone condensador para gravações e reuniões - Modelo 14",
+    "categoryId": 1,
+    "price": 1034.68,
+    "stock": 94
+  },
+  {
+    "name": "Caixa de Som 4K 100 #199",
+    "description": "Caixa de som estéreo com graves reforçados - Modelo 100",
+    "categoryId": 1,
+    "price": 1474.95,
+    "stock": 97
+  },
+  {
+    "name": "Impressora Ergonomic 200 #200",
+    "description": "Impressora multifuncional econômica e rápida - Modelo 200",
+    "categoryId": 1,
+    "price": 2537.49,
+    "stock": 245
+  },
+  {
+    "name": "Roteador Ergonomic G5 #201",
+    "description": "Roteador de alta velocidade com ampla cobertura - Modelo G5",
+    "categoryId": 1,
+    "price": 590.22,
+    "stock": 58
+  },
+  {
+    "name": "Cadeira Compact Z9 #202",
+    "description": "Cadeira ergonômica com ajuste de altura e lombar - Modelo Z9",
+    "categoryId": 1,
+    "price": 2418.87,
+    "stock": 152
+  },
+  {
+    "name": "Hub USB Super 1000 #203",
+    "description": "Adaptador multiportas para expansão de conectividade - Modelo 1000",
+    "categoryId": 1,
+    "price": 73.21,
+    "stock": 50
+  },
+  {
+    "name": "HD Externo Office G5 #204",
+    "description": "Armazenamento portátil de alta capacidade - Modelo G5",
+    "categoryId": 1,
+    "price": 375.06,
+    "stock": 400
+  },
+  {
+    "name": "Hub USB NextGen 500 #205",
+    "description": "Adaptador multiportas para expansão de conectividade - Modelo 500",
+    "categoryId": 1,
+    "price": 356.97,
+    "stock": 5
+  },
+  {
+    "name": "Smartphone Mechanical Z9 #206",
+    "description": "Smartphone com câmera avançada e bateria duradoura - Modelo Z9",
+    "categoryId": 1,
+    "price": 1463.17,
+    "stock": 270
+  },
+  {
+    "name": "Roteador Eco 200 #207",
+    "description": "Roteador de alta velocidade com ampla cobertura - Modelo 200",
+    "categoryId": 1,
+    "price": 998.05,
+    "stock": 394
+  },
+  {
+    "name": "Monitor Slim X1 #208",
+    "description": "Monitor de alta definição para produtividade e jogos - Modelo X1",
+    "categoryId": 1,
+    "price": 2644.81,
+    "stock": 479
+  },
+  {
+    "name": "SSD Mechanical 200 #209",
+    "description": "Unidade de armazenamento rápido de estado sólido - Modelo 200",
+    "categoryId": 1,
+    "price": 385.5,
+    "stock": 327
+  },
+  {
+    "name": "Nobreak Mega 32 #210",
+    "description": "Nobreak para proteção contra quedas de energia - Modelo 32",
+    "categoryId": 1,
+    "price": 1754.39,
+    "stock": 164
+  },
+  {
+    "name": "Smartphone Pro 1000 #211",
+    "description": "Smartphone com câmera avançada e bateria duradoura - Modelo 1000",
+    "categoryId": 1,
+    "price": 3833.54,
+    "stock": 120
+  },
+  {
+    "name": "Mouse Mechanical 16 #212",
+    "description": "Mouse ergonômico de alta precisão - Modelo 16",
+    "categoryId": 1,
+    "price": 436.86,
+    "stock": 83
+  },
+  {
+    "name": "Caixa de Som Modern S2 #213",
+    "description": "Caixa de som estéreo com graves reforçados - Modelo S2",
+    "categoryId": 1,
+    "price": 868.22,
+    "stock": 144
+  },
+  {
+    "name": "Carregador Super 200 #214",
+    "description": "Carregador rápido compatível com múltiplos dispositivos - Modelo 200",
+    "categoryId": 1,
+    "price": 373.58,
+    "stock": 129
+  },
+  {
+    "name": "Suporte 8K 17 #215",
+    "description": "Suporte articulado para melhor ergonomia na mesa - Modelo 17",
+    "categoryId": 1,
+    "price": 234.19,
+    "stock": 476
+  },
+  {
+    "name": "Nobreak 4K 17 #216",
+    "description": "Nobreak para proteção contra quedas de energia - Modelo 17",
+    "categoryId": 1,
+    "price": 2044.37,
+    "stock": 146
+  },
+  {
+    "name": "Carregador Compact 500 #217",
+    "description": "Carregador rápido compatível com múltiplos dispositivos - Modelo 500",
+    "categoryId": 1,
+    "price": 141.83,
+    "stock": 6
+  },
+  {
+    "name": "SSD Elite S2 #218",
+    "description": "Unidade de armazenamento rápido de estado sólido - Modelo S2",
+    "categoryId": 1,
+    "price": 1538.34,
+    "stock": 301
+  },
+  {
+    "name": "Caixa de Som NextGen 17 #219",
+    "description": "Caixa de som estéreo com graves reforçados - Modelo 17",
+    "categoryId": 1,
+    "price": 775.36,
+    "stock": 252
+  },
+  {
+    "name": "Roteador Compact 1000 #220",
+    "description": "Roteador de alta velocidade com ampla cobertura - Modelo 1000",
+    "categoryId": 1,
+    "price": 1182.25,
+    "stock": 198
+  },
+  {
+    "name": "Suporte Modern G5 #221",
+    "description": "Suporte articulado para melhor ergonomia na mesa - Modelo G5",
+    "categoryId": 1,
+    "price": 435.88,
+    "stock": 362
+  },
+  {
+    "name": "Webcam Turbo M3 #222",
+    "description": "Webcam com imagem nítida para videochamadas - Modelo M3",
+    "categoryId": 1,
+    "price": 321.52,
+    "stock": 402
+  },
+  {
+    "name": "Carregador Ultra G5 #223",
+    "description": "Carregador rápido compatível com múltiplos dispositivos - Modelo G5",
+    "categoryId": 1,
+    "price": 297.03,
+    "stock": 366
+  },
+  {
+    "name": "Hub USB Wireless 17 #224",
+    "description": "Adaptador multiportas para expansão de conectividade - Modelo 17",
+    "categoryId": 1,
+    "price": 238.32,
+    "stock": 23
+  },
+  {
+    "name": "Headset 4K G5 #225",
+    "description": "Headset com áudio imersivo e microfone integrado - Modelo G5",
+    "categoryId": 1,
+    "price": 1233.22,
+    "stock": 452
+  },
+  {
+    "name": "Suporte Plus 500 #226",
+    "description": "Suporte articulado para melhor ergonomia na mesa - Modelo 500",
+    "categoryId": 1,
+    "price": 452.83,
+    "stock": 12
+  },
+  {
+    "name": "Headset Ergonomic 17 #227",
+    "description": "Headset com áudio imersivo e microfone integrado - Modelo 17",
+    "categoryId": 1,
+    "price": 215.78,
+    "stock": 405
+  },
+  {
+    "name": "Microfone Compact M3 #228",
+    "description": "Microfone condensador para gravações e reuniões - Modelo M3",
+    "categoryId": 1,
+    "price": 907.82,
+    "stock": 441
+  },
+  {
+    "name": "HD Externo NextGen 1000 #229",
+    "description": "Armazenamento portátil de alta capacidade - Modelo 1000",
+    "categoryId": 1,
+    "price": 591.61,
+    "stock": 167
+  },
+  {
+    "name": "Caixa de Som NextGen 1000 #230",
+    "description": "Caixa de som estéreo com graves reforçados - Modelo 1000",
+    "categoryId": 1,
+    "price": 163.49,
+    "stock": 40
+  },
+  {
+    "name": "Webcam Essential S2 #231",
+    "description": "Webcam com imagem nítida para videochamadas - Modelo S2",
+    "categoryId": 1,
+    "price": 947.89,
+    "stock": 387
+  },
+  {
+    "name": "Teclado Ergonomic 16 #232",
+    "description": "Teclado confortável com resposta tátil precisa - Modelo 16",
+    "categoryId": 1,
+    "price": 697.1,
+    "stock": 365
+  },
+  {
+    "name": "Mouse Mechanical 24 #233",
+    "description": "Mouse ergonômico de alta precisão - Modelo 24",
+    "categoryId": 1,
+    "price": 464.87,
+    "stock": 467
+  },
+  {
+    "name": "Notebook Ultra G5 #234",
+    "description": "Notebook para uso profissional e diário - Modelo G5",
+    "categoryId": 1,
+    "price": 8134.16,
+    "stock": 155
+  },
+  {
+    "name": "Roteador Smart Z9 #235",
+    "description": "Roteador de alta velocidade com ampla cobertura - Modelo Z9",
+    "categoryId": 1,
+    "price": 355.06,
+    "stock": 276
+  },
+  {
+    "name": "Carregador Turbo 24 #236",
+    "description": "Carregador rápido compatível com múltiplos dispositivos - Modelo 24",
+    "categoryId": 1,
+    "price": 110.24,
+    "stock": 45
+  },
+  {
+    "name": "Nobreak NextGen M3 #237",
+    "description": "Nobreak para proteção contra quedas de energia - Modelo M3",
+    "categoryId": 1,
+    "price": 1585.06,
+    "stock": 128
+  },
+  {
+    "name": "Caixa de Som Modern 17 #238",
+    "description": "Caixa de som estéreo com graves reforçados - Modelo 17",
+    "categoryId": 1,
+    "price": 455.96,
+    "stock": 331
+  },
+  {
+    "name": "Microfone Mechanical X1 #239",
+    "description": "Microfone condensador para gravações e reuniões - Modelo X1",
+    "categoryId": 1,
+    "price": 926.86,
+    "stock": 465
+  },
+  {
+    "name": "Suporte Classic S2 #240",
+    "description": "Suporte articulado para melhor ergonomia na mesa - Modelo S2",
+    "categoryId": 1,
+    "price": 356.21,
+    "stock": 85
+  },
+  {
+    "name": "Teclado Mechanical V2 #241",
+    "description": "Teclado confortável com resposta tátil precisa - Modelo V2",
+    "categoryId": 1,
+    "price": 880.06,
+    "stock": 158
+  },
+  {
+    "name": "Carregador Prime X1 #242",
+    "description": "Carregador rápido compatível com múltiplos dispositivos - Modelo X1",
+    "categoryId": 1,
+    "price": 203.47,
+    "stock": 159
+  },
+  {
+    "name": "Mesa Wireless 200 #243",
+    "description": "Mesa espaçosa com acabamento resistente - Modelo 200",
+    "categoryId": 1,
+    "price": 625.98,
+    "stock": 200
+  },
+  {
+    "name": "Impressora Smart S2 #244",
+    "description": "Impressora multifuncional econômica e rápida - Modelo S2",
+    "categoryId": 1,
+    "price": 2585.24,
+    "stock": 156
+  },
+  {
+    "name": "Notebook Super M3 #245",
+    "description": "Notebook para uso profissional e diário - Modelo M3",
+    "categoryId": 1,
+    "price": 4639.02,
+    "stock": 294
+  },
+  {
+    "name": "Monitor Modern 200 #246",
+    "description": "Monitor de alta definição para produtividade e jogos - Modelo 200",
+    "categoryId": 1,
+    "price": 3623.29,
+    "stock": 467
+  },
+  {
+    "name": "SSD Mini 32 #247",
+    "description": "Unidade de armazenamento rápido de estado sólido - Modelo 32",
+    "categoryId": 1,
+    "price": 1167.37,
+    "stock": 185
+  },
+  {
+    "name": "Webcam Essential 27 #248",
+    "description": "Webcam com imagem nítida para videochamadas - Modelo 27",
+    "categoryId": 1,
+    "price": 639.13,
+    "stock": 352
+  },
+  {
+    "name": "Headset Essential 16 #249",
+    "description": "Headset com áudio imersivo e microfone integrado - Modelo 16",
+    "categoryId": 1,
+    "price": 1276.36,
+    "stock": 335
+  },
+  {
+    "name": "Monitor Studio 100 #250",
+    "description": "Monitor de alta definição para produtividade e jogos - Modelo 100",
+    "categoryId": 1,
+    "price": 865.11,
+    "stock": 191
+  }
+]
